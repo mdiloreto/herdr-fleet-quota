@@ -1,5 +1,10 @@
 # herdr-fleet-quota
 
+> **Moved.** The headless refresh helper and its installer now live in
+> [mdiloreto/usage-insights](https://github.com/mdiloreto/usage-insights):
+> `sh scripts/install-quota.sh host`. The fleet bar there replaces this repo's viewer mod.
+> This repository is archived and gets no further fixes.
+
 A Herdr mod that tells you which AI providers still have capacity, across every machine in your Herdr fleet. A compact top-bar badge shows one decisive percentage with the icon of the provider it comes from, plus how many other providers are available; a dialog shows the detail per machine, provider and account.
 
 These are saved quota readings, not cost estimates and not a live meter. The mod reads the usage records the Omarchy agents collector writes on each measured host. It never calls a provider itself, never adds accounts or balances together, and never installs a collector. An optional, separate helper for headless Linux hosts (below) can keep those records fresh; it is not part of the viewer install.
